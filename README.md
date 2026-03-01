@@ -1,6 +1,6 @@
 # 🥋 Chuck Norris Facts (Modular)
 
-Demo:
+Demo: https://note-salaf.github.io/Chuck-Norris-api/
 
 ![alt text](./assets/images/screenshot.png)
 
@@ -115,5 +115,6 @@ Responsável por:
 - Estrutura MVC
 
 ---
+
 
 Projeto desenvolvido para fins de estudo e prática em JavaScript moderno.
